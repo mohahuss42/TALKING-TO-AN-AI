@@ -1,0 +1,58 @@
+MESSAGE 1
+
+- Tool used:
+  ChatGPT (GPT-6) – Email Writing.
+
+- Original prompt:
+  "write me an email for my boss"
+
+- Result:
+  ChatGPT asked for clarification because the prompt did not specify the purpose, topic, or content of the email.
+
+- Improved prompt:
+  "Write a professional email to my boss requesting a meeting to discuss project progress and upcoming deadlines. Use a polite and formal tone."
+
+- Result:
+  A focused, professional email with a clear subject, greeting, purpose, and closing.
+
+- What made the difference:
+  The original prompt was too general. The improved prompt specified the recipient, purpose, and desired tone, allowing ChatGPT to produce a more relevant email.
+
+
+MESSAGE 2
+
+- Tool used:
+  ChatGPT (GPT-6) – Email Writing.
+
+- Original prompt:
+  "I'm a project manager at a company called Lumio, I want you to write an email for the 40 employees that we are moving our headquarters to the planet Magrathea. We are moving in 5 weeks from now."
+
+- Result:
+  ChatGPT generated a complete company-wide announcement email explaining the relocation, preparing employees for the transition, and outlining the next steps.
+
+- Improved prompt:
+  "I am the Project Manager at Lumio. Write a professional and engaging announcement email addressed to all 40 employees explaining that our headquarters will relocate to the planet Magrathea on January 11, 2027. Include the reason for the announcement, relocation preparations, transportation, accommodation, work arrangements, and a reassuring message. Use a confident, positive, and professional management tone."
+
+- Result:
+  A more detailed and structured announcement that provides employees with clear information about the relocation and what to expect.
+
+- What made the difference:
+  The second prompt provided much more context, including:
+  1. The sender's position (Project Manager).
+  2. The company name (Lumio).
+  3. The target audience (40 employees).
+  4. The purpose (headquarters relocation).
+  5. The destination (planet Magrathea).
+  6. The timeline (five weeks).
+
+  This information allowed ChatGPT to understand the situation and create a realistic, relevant, and well-structured announcement.
+
+
+OVERALL DIFFERENCE
+
+Message 1 was short and general, so ChatGPT needed to ask questions before writing the email.
+
+Message 2 was detailed and specific, so ChatGPT could immediately generate a complete email tailored to the situation.
+
+CONCLUSION:
+The more context, details, audience information, and clear instructions you provide in a prompt, the more accurate, useful, and relevant the AI-generated result will be.
