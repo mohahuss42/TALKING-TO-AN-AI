@@ -1,0 +1,28 @@
+1. NOTICE PERIOD IN THE LEASE
+
+Article 6.1 of the lease requires the tenant to give THREE (3) MONTHS' notice. Notice must be given by recorded delivery with acknowledgement of receipt, by bailiff's notice, or by hand delivery against a signed receipt.
+
+2. REDUCED NOTICE PERIOD
+
+- Possible: yes
+- Reason(s): The rented flat is located at 27 Towel Avenue, Light City, Ursa Minor Beta. Light City is expressly listed in the appendix to the Housing Code as a high-demand rental area. This is sufficient to qualify for the reduced notice period. There may also be a separate ground if the tenant is formally relocated by their employer, but the facts provided do not establish that this is a formal employer relocation.
+- Article(s) of the Housing Code: Article L-213(1) reduces the notice period to one month when the home is located in a high-demand rental area listed in the appendix. The appendix lists “Light City (Ursa Minor Beta)”. Article L-213(2) also provides a one-month notice period where the tenant “is relocated by their employer”. To claim the reduced period, Article L-213 requires the tenant to state the reason in the notice letter and provide proof when sending it.
+
+3. EARLIEST DEPARTURE
+
+- Letter sent: today (7 December 2026)
+- Estimated receipt by the landlord: The documents do not specify a postal or delivery time, so the number of days cannot be determined from the information provided. The notice period starts only when the landlord receives the notice. If received today, receipt is in 0 days.
+- Earliest possible departure: One month after the landlord receives the notice. If received today, the earliest date is 7 January 2027.
+- Compatible with the move in 5 weeks: yes, provided the landlord receives the notice on 7 December 2026 or sufficiently early for the one-month period to end by the planned move date. Five weeks after 7 December 2026 is 11 January 2027.
+- Explanation: Article L-214 says the notice period starts on the day the landlord receives the notice, not the day it is sent. Article L-213 provides the one-month reduced period because the flat is in Light City, a listed high-demand rental area. Article L-215 says the tenant owes rent and charges only for the duration of the notice period, unless a new tenant occupies the home earlier with the landlord's agreement. Therefore, if the landlord receives the letter on 7 December 2026, the one-month period ends on 7 January 2027, before the planned move on 11 January 2027. The tenant should use one of the delivery methods listed in Article L-214, keep proof of receipt, state the Light City reason in the letter, and provide supporting proof.
+
+4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 | Requires rent to be paid exclusively by direct debit. | Article L-220(a): prohibits requiring the tenant to pay rent by direct debit. |
+| Article 4.2 | Imposes a late-payment penalty of 10% of the rent per week of delay. | Article L-220(b): prohibits penalties or fines for late payment of rent or charges. |
+| Article 7.3 | Requires the tenant to insure the home exclusively with Vogon Insurance, the landlord's chosen partner. | Article L-220(d): prohibits requiring the tenant to take out insurance with an insurer chosen by the landlord. |
+| Article 7.5 | Strictly forbids keeping any pet whatsoever. | Article L-220(c): prohibits clauses forbidding pets, except species classified as dangerous. |
+
+Under Article L-220, the clauses listed above are deemed unwritten and have no effect. The rest of the contract continues to apply. The supplied lease does not contain a clause requiring the tenant to pay for an inventory carried out by the landlord, so Article L-220(e) is not implicated by the text provided.

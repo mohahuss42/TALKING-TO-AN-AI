@@ -1,0 +1,65 @@
+MESSAGE 1
+
+- Tool used:
+  ChatGPT (GPT-6) – Email Writing.
+
+- Original prompt:
+  "write me an email for my boss"
+
+- Result:
+  ChatGPT asked for clarification because the prompt did not specify the purpose, topic, or content of the email.
+
+- Improved prompt:
+  "I'm a project manager at a company called Lumio, I want you to write an email for the 40 employees that we are moving our headquarters to the planet Magrathea. We are moving in 5 weeks from now."
+
+- Result:
+  ChatGPT generated a complete company-wide announcement email explaining the relocation, preparing employees for the transition, and outlining the next steps.
+
+- What made the difference:
+  The original prompt was too general. The improved prompt specified the recipient, purpose, and desired tone, allowing ChatGPT to produce a more relevant email.
+
+
+
+
+MESSAGE 2
+
+- Tool used:
+  ChatGPT (GPT-6) – Meal Planning and Recipe Generation.
+
+- Original prompt:
+  "dinner idea"
+
+- Result:
+  ChatGPT suggested one dinner recipe: creamy garlic chicken pasta. It included the ingredients, preparation steps, and cooking time.
+
+- Improved prompt:
+  "I want you to send me dinner ideas for a family of 4, including 2 children and 2 adults. We prefer Arabic food."
+
+- Result:
+  ChatGPT provided 7 Arabic dinner ideas, including chicken mansaf, kofta bil sanieh, chicken shawarma, mahshi, kabsa, musakhan, and lentil soup. It also suggested a weekly dinner schedule.
+
+- What made the difference:
+  The original prompt was very general and did not specify the number of people or food preferences. The improved prompt included the family size, children's ages group, and preference for Arabic food, allowing ChatGPT to suggest more suitable meals.
+
+
+
+
+MESSAGE 3
+
+- Tool used:
+  ChatGPT (GPT-6) – Explanation and Simplification.
+
+- Original prompt:
+  "Explain pensions."
+
+- Result:
+  ChatGPT provided a general explanation of pensions, including how they work, the different types of pensions, and why they are important.
+
+- Improved prompt:
+  "Explain pensions simply to your 9-year-old, who is asking you why their grandmother doesn't work anymore."
+
+- Result:
+  ChatGPT explained pensions using simple, child-friendly language. It used the example of Grandma retiring and compared a pension to a piggy bank that helps people have money when they get older.
+
+- What made the difference:
+  The original prompt did not specify the target audience or the level of explanation needed. The improved prompt identified the audience as a 9-year-old and provided a real-life situation involving their grandmother. This helped ChatGPT adapt its language, examples, and explanation to make the topic easier for a child to understand.
